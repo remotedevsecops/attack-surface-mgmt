@@ -1,5 +1,7 @@
 # ASM 툴킷 (Attack Surface Management)
 
+**▶ [렌더된 데모 대시보드 바로 보기](https://remotedevsecops.github.io/attack-surface-mgmt/data/sample/asm_report.html)** — 실제 실행 결과(비식별화)를 브라우저에서 바로 확인
+
 > ⚠️ 대상은 본인 소유 도메인 또는 명시적 허가 범위(버그바운티)만. 실서비스 금지.
 
 외부에서 보이는 공격표면을 발견·추적하고, 발견한 API를
@@ -9,6 +11,8 @@
 ## 결과 샘플
 
 본인 소유 도메인을 대상으로 실제 실행한 결과를 **비식별화**한 예시입니다.
+
+[![ASM 대시보드 — 발견·프로브·서브도메인 탈취 점검·시크릿 활성 검증·API 능동 검증](data/sample/asm_report.png)](https://remotedevsecops.github.io/attack-surface-mgmt/data/sample/asm_report.html)
 
 - 🔗 **[렌더된 대시보드 바로 보기](https://remotedevsecops.github.io/attack-surface-mgmt/data/sample/asm_report.html)** — 외부 도메인(S0~S2) + 로컬 crAPI(S3~S5)를 타겟별로 분리한 단일 HTML 리포트
 - 원본·설명: [`data/sample/`](data/sample/) (대시보드 HTML, 발견 자산·프로브 JSON)
